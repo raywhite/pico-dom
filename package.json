@@ -43,20 +43,20 @@
   },
   "prettier": "@raywhite/prettier-config",
   "dependencies": {
-    "parse5": "^8.0.1",
-    "parse5-htmlparser2-tree-adapter": "^8.0.1"
+    "parse5": "^8.0.0",
+    "parse5-htmlparser2-tree-adapter": "^8.0.0"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
-    "@raywhite/eslint-config": "^3.0.1",
+    "@raywhite/eslint-config": "^3.1.0",
     "@raywhite/prettier-config": "^0.1.2",
     "@tsconfig/recommended": "^1.0.13",
     "@types/node": "^24.13.1",
     "eslint": "^9.39.4",
     "prettier": "^3.8.3",
-    "tsup": "^8.5.1",
+    "tsup": "^9.0.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.61.0",
-    "vitest": "^4.1.8"
+    "vitest": "^5.1.2"
   }
 }

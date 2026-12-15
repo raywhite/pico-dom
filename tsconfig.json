@@ -5,10 +5,6 @@
     "allowImportingTsExtensions": true,
     "erasableSyntaxOnly": true,
     "module": "esnext",
-    // tsup's dts rollup unconditionally injects a (now-deprecated) `baseUrl`
-    // (rollup.js: `baseUrl: compilerOptions.baseUrl || "."`), even when we omit
-    // it. No published tsup drops this yet; silence until one does.
-    "ignoreDeprecations": "6.0",
     "target": "es2022",
     "lib": ["es2022", "dom"],
     "strict": true,
