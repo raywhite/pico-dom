@@ -20,7 +20,8 @@
   },
   "files": [
     "lib",
-    "src"
+    "src",
+    "CHANGELOG.md"
   ],
   "repository": {
     "type": "git",
