@@ -65,4 +65,9 @@ describe('parse and stringify', () => {
     // NOTE: This esacapes ampersands... WTF?
     expect(stringify(parsed)).not.toBe(_markup);
   });
+
+  it('escapes < and > in attribute values but not quotes in text', () => {
+    const parsed = parse('<a title="a<b>&quot;c">x &gt; "y"</a>');
+    expect(stringify(parsed)).toBe('<a title="a&lt;b&gt;&quot;c">x &gt; "y"</a>');
+  });
 });
